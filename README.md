@@ -1,51 +1,39 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/circuito-estreito.svg">
-  <img src="assets/circuito-largo.svg" width="100%" alt="Lucas Leal, escrito em displays de 7 segmentos. Abaixo, um circuito lógico soma quantas das 7 chaves estão ligadas.">
-</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="Lucas Leal, Data Analyst"></picture>
 
-**Mexa no circuito:** [**chave&nbsp;0**](https://github.com/Luckleal/Luckleal/issues/new?title=chave+0&body=Clique+em+criar+a+issue+para+virar+a+chave+0.) · [**chave&nbsp;1**](https://github.com/Luckleal/Luckleal/issues/new?title=chave+1&body=Clique+em+criar+a+issue+para+virar+a+chave+1.) · [**chave&nbsp;2**](https://github.com/Luckleal/Luckleal/issues/new?title=chave+2&body=Clique+em+criar+a+issue+para+virar+a+chave+2.) · [**chave&nbsp;3**](https://github.com/Luckleal/Luckleal/issues/new?title=chave+3&body=Clique+em+criar+a+issue+para+virar+a+chave+3.) · [**chave&nbsp;4**](https://github.com/Luckleal/Luckleal/issues/new?title=chave+4&body=Clique+em+criar+a+issue+para+virar+a+chave+4.) · [**chave&nbsp;5**](https://github.com/Luckleal/Luckleal/issues/new?title=chave+5&body=Clique+em+criar+a+issue+para+virar+a+chave+5.) · [**chave&nbsp;6**](https://github.com/Luckleal/Luckleal/issues/new?title=chave+6&body=Clique+em+criar+a+issue+para+virar+a+chave+6.)
+<picture><source media="(max-width: 600px)" srcset="assets/painel-mobile.svg"><img src="assets/painel.svg" width="100%" alt="Role: Data Analyst. Location: Palmas, Tocantins, Brazil. Focus: Analytics, BI, Data Viz, ML. Gráfico de contribuições por mês no GitHub."></picture>
 
-Escolha uma chave e envie a issue que abrir. Uma Action simula o circuito com a nova entrada e redesenha a imagem em alguns minutos.
+## `~/about# cat identity.txt`
 
-## Oi, eu sou o Lucas
+I'm Lucas, a data analyst from Palmas, Brazil. I collect, clean, model and visualize data to answer real business questions.
 
-Estudo computação em Palmas, Tocantins. Gosto de análise de dados e de descobrir como as coisas funcionam por dentro, de compiladores a serviços em nuvem.
+I like finding out what the numbers hide, why metrics move, and how to explain it so people can act on it. I also build software, from cloud systems to mobile apps.
 
-O desenho acima é um programa escrito em **Circuit**, uma linguagem para circuitos lógicos que criei com o [Jonas Gabriel](https://github.com/jonasssgabriel). Um trecho dele:
+## `~/projects# ls`
 
-```
-p[0] = chave[0] XOR chave[1] @delay 2.0;
-s[0] = p[0] XOR chave[2]     @delay 2.0;
-c[0] = k[0] OR g[0]          @delay 1.0;
-```
+<a href="https://github.com/Luckleal/CyberSentinel"><picture><source media="(max-width: 600px)" srcset="assets/projeto-cybersentinel-mobile.svg"><img src="assets/projeto-cybersentinel.svg" width="100%" alt="CyberSentinel: detects brute force and hijacked accounts in real time"></picture></a>
 
-[Programa completo](circuito/contador.circ) · [Código que desenha](scripts/desenhar.py) · [Experimentar a linguagem no navegador](https://ghostwhite-baboon-560331.hostingersite.com/)
+<a href="https://github.com/Luckleal/reconhecimento-roupas-cnn"><picture><source media="(max-width: 600px)" srcset="assets/projeto-roupas-mobile.svg"><img src="assets/projeto-roupas.svg" width="100%" alt="Clothing Classifier: a neural network that recognizes 10 types of clothing"></picture></a>
 
-## Projetos
+<a href="https://github.com/Luckleal/circuito-lang"><picture><source media="(max-width: 600px)" srcset="assets/projeto-circuit-mobile.svg"><img src="assets/projeto-circuit.svg" width="100%" alt="Circuit: a small language for logic circuits"></picture></a>
 
-### [Circuit](https://github.com/Luckleal/circuito-lang)
+<a href="https://github.com/Luckleal/App_Cronograma"><picture><source media="(max-width: 600px)" srcset="assets/projeto-cronograma-mobile.svg"><img src="assets/projeto-cronograma.svg" width="100%" alt="Meu Cronograma: schedule app for shifts, classes and internships"></picture></a>
 
-Linguagem para descrever circuitos lógicos combinacionais, com análise léxica, sintática e semântica, simulador e interface web. Python e ANTLR.
+## `~/stack# ./enumerate.sh`
 
-### [CyberSentinel](https://github.com/Luckleal/CyberSentinel)
+**Data**<br>
+![Python](https://img.shields.io/badge/Python-050a07?style=for-the-badge&logo=python&logoColor=00ff66) ![R](https://img.shields.io/badge/R-050a07?style=for-the-badge&logo=r&logoColor=00ff66) ![SQL](https://img.shields.io/badge/SQL-050a07?style=for-the-badge&logo=postgresql&logoColor=00ff66) ![pandas](https://img.shields.io/badge/pandas-050a07?style=for-the-badge&logo=pandas&logoColor=00ff66) ![NumPy](https://img.shields.io/badge/NumPy-050a07?style=for-the-badge&logo=numpy&logoColor=00ff66) ![scikit-learn](https://img.shields.io/badge/scikit--learn-050a07?style=for-the-badge&logo=scikitlearn&logoColor=00ff66) ![Jupyter](https://img.shields.io/badge/Jupyter-050a07?style=for-the-badge&logo=jupyter&logoColor=00ff66) ![Power BI](https://img.shields.io/badge/Power_BI-050a07?style=for-the-badge) ![Plotly](https://img.shields.io/badge/Plotly-050a07?style=for-the-badge&logo=plotly&logoColor=00ff66)
 
-Detecta força bruta e contas comprometidas em tempo real, usando serviços da AWS emulados no LocalStack. Feito em equipe, em Python.
+**Software**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-050a07?style=for-the-badge&logo=typescript&logoColor=00ff66) ![React Native](https://img.shields.io/badge/React_Native-050a07?style=for-the-badge&logo=react&logoColor=00ff66) ![Flask](https://img.shields.io/badge/Flask-050a07?style=for-the-badge&logo=flask&logoColor=00ff66) ![Docker](https://img.shields.io/badge/Docker-050a07?style=for-the-badge&logo=docker&logoColor=00ff66) ![TensorFlow](https://img.shields.io/badge/TensorFlow-050a07?style=for-the-badge&logo=tensorflow&logoColor=00ff66) ![Git](https://img.shields.io/badge/Git-050a07?style=for-the-badge&logo=git&logoColor=00ff66)
 
-<a href="https://github.com/Luckleal/CyberSentinel"><img src="https://raw.githubusercontent.com/Luckleal/CyberSentinel/HEAD/docs/painel.gif" width="100%" alt="Painel do CyberSentinel mostrando incidentes que sobem de risco conforme os eventos chegam"></a>
+## `~/learning# cat roadmap.txt`
 
-### [Reconhecimento de roupas](https://github.com/Luckleal/reconhecimento-roupas-cnn)
+Advanced SQL, statistics for data science, data storytelling and machine learning fundamentals. Next certification: Microsoft PL-300 (Power BI Data Analyst).
 
-Rede neural convolucional que classifica fotos de roupas em 10 categorias e pode ser treinada de novo com as correções de quem usa. TensorFlow e Gradio.
+## `~/activity# tail -f`
 
-### [Meu Cronograma](https://github.com/Luckleal/App_Cronograma)
+<img src="https://raw.githubusercontent.com/Luckleal/Luckleal/output/github-snake.svg" width="100%" alt="Snake animation eating my GitHub contributions">
 
-Aplicativo para organizar plantões, aulas e estágios, com lembretes. Os dados ficam no aparelho. React Native, Expo e TypeScript.
+## `~/contact# ./connect.sh`
 
-## Ferramentas
-
-**Uso nos projetos:** Python, TypeScript, JavaScript, React Native, Flask, PostgreSQL, Docker, TensorFlow<br>
-**Estudando agora:** SQL avançado, estatística, Power BI
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/lucas-leal-b0448427a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas_Leal-0c3a20?style=for-the-badge&labelColor=050a07)](https://www.linkedin.com/in/lucas-leal-b0448427a/) [![GitHub](https://img.shields.io/badge/GitHub-Luckleal-0c3a20?style=for-the-badge&logo=github&logoColor=00ff66&labelColor=050a07)](https://github.com/Luckleal)
