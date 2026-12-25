@@ -1,0 +1,59 @@
+name: Circuito
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+# Uma jogada por vez. Cada execução aplica todas as issues de jogada abertas,
+# então nenhuma se perde se várias chegarem juntas.
+concurrency:
+  group: circuito
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  jogar:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'chave ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/checkout@v7
+        with:
+          repository: Luckleal/circuito-lang
+          ref: 33292656625c9abb56eaee2f77734e67dd6112d1
+          path: circuito-lang
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Gerar o parser da linguagem Circuit
+        run: |
+          python -m pip install -q antlr4-tools antlr4-python3-runtime==4.13.2
+          bash circuito-lang/generate.sh
+      - name: Aplicar as jogadas e redesenhar
+        run: |
+          gh issue list --state open --limit 100 --json number,title,author \
+            --jq '[.[] | select(.title | test("^chave [0-6]$"))] | sort_by(.number)' > "$RUNNER_TEMP/jogadas.json"
+          python scripts/desenhar.py circuito-lang "$RUNNER_TEMP/jogadas.json"
+      - name: Publicar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets circuito/estado.json
+          git diff --cached --quiet || git commit -m "Atualiza o circuito"
+          git pull --rebase
+          git push
+      - name: Responder e fechar as issues
+        run: |
+          total=$(jq '.chaves | add' circuito/estado.json)
+          jq -r '.[].number' "$RUNNER_TEMP/jogadas.json" | while read -r numero; do
+            gh issue close "$numero" --comment "Feito! Agora há $total de 7 chaves ligadas. O desenho atualiza em alguns minutos: https://github.com/$GITHUB_REPOSITORY_OWNER"
+          done
