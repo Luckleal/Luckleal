@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - run: python scripts/maquinas.py
+      - run: python scripts/perfil.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Publicar se algo mudou
